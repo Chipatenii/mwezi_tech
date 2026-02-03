@@ -121,6 +121,62 @@
         </div>
     </section>
 
+    <!-- About Section -->
+    <section id="about" class="section reveal" style="background-color: var(--color-surface);">
+        <div class="container">
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem; align-items: center;">
+                <!-- Content -->
+                <div>
+                    <span
+                        style="color: var(--color-accent); font-weight: 700; letter-spacing: 1px; text-transform: uppercase; font-size: 0.85rem; display: block; margin-bottom: 1rem;">Who
+                        We Are</span>
+                    <h2 style="margin-bottom: 1.5rem;">Leading the Transition to Sustainable Energy</h2>
+                    <p style="font-size: 1.1rem; color: var(--color-text); margin-bottom: 1.5rem;">
+                        At <strong>Mwezi Technologies</strong>, we are driven by a singular mission: to empower Zambian
+                        homes and businesses with reliable energy and clean water security.
+                    </p>
+                    <p style="color: var(--color-text-light); margin-bottom: 2rem;">
+                        Founded on the principles of engineering excellence and integrity, we specialize in designing
+                        custom solar and water reticulation systems that stand the test of time. Whether it's a rural
+                        water project or an urban backup power system, we bring the same level of dedication and
+                        precision to every installation.
+                    </p>
+
+                    <div style="display: flex; gap: 2rem;">
+                        <div>
+                            <span
+                                style="font-size: 2.5rem; font-weight: 800; color: var(--color-primary); display: block;">50+</span>
+                            <span style="font-size: 0.85rem; color: var(--color-text-light); font-weight: 600;">Projects
+                                Completed</span>
+                        </div>
+                        <div>
+                            <span
+                                style="font-size: 2.5rem; font-weight: 800; color: var(--color-water); display: block;">100%</span>
+                            <span style="font-size: 0.85rem; color: var(--color-text-light); font-weight: 600;">Client
+                                Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Image/Graphic -->
+                <div style="position: relative;">
+                    <div
+                        style="background-color: var(--color-primary); border-radius: var(--radius-lg); overflow: hidden; height: 400px; position: relative; z-index: 1;">
+                        <!-- Placeholder or relevant image if available, using a solid color block for now to fit the theme if image missing -->
+                        <img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Mwezi Team at Work"
+                            style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8;">
+                    </div>
+                    <!-- Decorative back block -->
+                    <div
+                        style="position: absolute; top: 2rem; right: -2rem; width: 100%; height: 100%; border: 2px solid var(--color-accent); border-radius: var(--radius-lg); z-index: 0; display: none;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Core Expertise (Zig Zag Layout) -->
     <section id="services" class="section reveal">
         <div class="container">
@@ -185,10 +241,20 @@
             <div style="display: flex; justify-content: center; flex-wrap: wrap;">
 
                 <div class="project-card">
-                    <!-- Main Image container -->
-                    <div class="project-image-container">
-                        <img src="images/kalomo_tower_full.png" alt="Kalomo Park Water Tower"
-                            class="project-image-main">
+                    <!-- Images Row (4 images in one row) -->
+                    <div class="project-images-row">
+                        <div class="image-item">
+                            <img src="images/kalomo_tower_full.png" alt="Kalomo Park Water Tower">
+                        </div>
+                        <div class="image-item">
+                            <img src="images/kalomo_construction.jpg" alt="Construction Phase">
+                        </div>
+                        <div class="image-item">
+                            <img src="images/kalomo_testing.png" alt="System Testing">
+                        </div>
+                        <div class="image-item">
+                            <img src="images/kalomo_site.png" alt="Site Handover">
+                        </div>
                     </div>
 
                     <div class="project-content">
@@ -198,19 +264,6 @@
                                 2025:</strong> Supply and installation of a complete water reticulation system including
                             a 5000L tank on a steel stand and extensive pipeline network. Project executed from site
                             inspection to handover in under 48 hours.</p>
-
-                        <!-- Mini Gallery -->
-                        <div class="project-gallery">
-                            <div class="gallery-item">
-                                <img src="images/kalomo_construction.jpg" alt="Construction Phase">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="images/kalomo_testing.png" alt="System Testing">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="images/kalomo_site.png" alt="Site Handover">
-                            </div>
-                        </div>
                     </div>
                 </div>
             </div>

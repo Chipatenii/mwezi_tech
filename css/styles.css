@@ -218,6 +218,29 @@ img {
   .logo {
     margin-left: 0;
   }
+
+  /* Hero Mobile Optimization */
+  .hero-content h1 {
+    font-size: 2.5rem !important;
+    /* Force smaller size */
+    line-height: 1.1;
+  }
+
+  .hero-content h2 {
+    font-size: 1rem !important;
+    line-height: 1.5;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    /* Full width buttons */
+    justify-content: center;
+  }
 }
 
 /* Buttons (Premium) */
@@ -370,10 +393,11 @@ img {
   background-color: var(--color-white);
   border-radius: var(--radius-lg);
   overflow: hidden;
+  /* Ensures images stay within rounded corners */
   box-shadow: var(--shadow-xl);
   transition: transform 0.3s ease;
-  max-width: 800px;
-  /* Constrain width */
+  max-width: 900px;
+  /* Increased slightly to accommodate 4 images */
   width: 100%;
   margin: 0 auto;
 }
@@ -382,24 +406,41 @@ img {
   transform: translateY(-5px);
 }
 
-.project-image-container {
-  background-color: #f1f5f9;
-  padding: 2rem;
-  text-align: center;
+/* 4-Column Image Row */
+.project-images-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+  /* Tiny gap for separation */
+  background-color: #e2e8f0;
+  /* Color between images */
   border-bottom: 1px solid #e2e8f0;
 }
 
-.project-image-main {
-  max-height: 350px;
-  width: auto;
-  max-width: 100%;
-  margin: 0 auto;
-  object-fit: contain;
-  filter: drop-shadow(0 10px 8px rgba(0, 0, 0, 0.1));
+.image-item {
+  aspect-ratio: 4/3;
+  /* Consistent height */
+  overflow: hidden;
+  background-color: #f8fafc;
+  position: relative;
+  cursor: pointer;
+}
+
+.image-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.image-item:hover img {
+  transform: scale(1.1);
 }
 
 .project-content {
   padding: 2.5rem;
+  text-align: left;
+  /* Reset text align if needed */
 }
 
 .project-location {
@@ -411,27 +452,13 @@ img {
   margin-bottom: 0.5rem;
 }
 
-/* Mini Gallery Grid */
-.project-gallery {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  /* 3 in a row */
-  gap: 1rem;
-  margin-top: 2rem;
-}
+@media (max-width: 640px) {
 
-.gallery-item {
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  aspect-ratio: 16/9;
-}
-
-.gallery-item img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  /* Keep images in a single row (4 cols) even on mobile, just smaller */
+  .image-item {
+    aspect-ratio: 1/1;
+    /* Square on mobile to save vertical space */
+  }
 }
 
 
@@ -486,6 +513,18 @@ img {
   line-height: 1.2;
 }
 
+
+/* Contact Form Container */
+.contact-form {
+  padding: 3rem;
+  /* Generous padding */
+}
+
+@media (max-width: 640px) {
+  .contact-form {
+    padding: 1.5rem;
+  }
+}
 
 /* Contact Form Inputs */
 .form-input,
